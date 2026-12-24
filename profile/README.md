@@ -2,40 +2,54 @@
 
 # ♠ NoCap-Lab
 
-**No cap. Just carry.**
+### No cap. Just carry.
 
-[One line what this lab is for]
+[One-line tagline for visitors]
+
+[![GitHub](https://img.shields.io/badge/GitHub-NoCap--Lab-black?style=flat-square&logo=github)](https://github.com/NoCap-Lab)
 
 </div>
 
 ---
 
-### About
+### What we build
 
-[2-3 sentences. What gets built here, who it's for, why it exists.]
+[2-3 sentences max. Public-facing, no internal stuff.]
 
-### Main Repos
+### Featured
 
-| Project | Description | Status |
-| :--- | :--- | :--- |
-| [Repo Name](REPO_LINK) | [What it does] | `Active` |
-| [Repo Name](REPO_LINK) | [What it does] | `WIP` |
-| [Repo Name](REPO_LINK) | [What it does] | `Archived` |
+| Project | What it is |
+| :--- | :--- |
+| **[Project Name](LINK)** | [One-line description] |
+| **[Project Name](LINK)** | [One-line description] |
+| **[Project Name](LINK)** | [One-line description] |
 
 ### Principles
 
-- [Principle 1]
-- [Principle 2]
-- [Principle 3]
+**01 — [Principle]**  
+[One line explanation]
+
+**02 — [Principle]**  
+[One line explanation]
+
+**03 — [Principle]**  
+[One line explanation]
 
 ### Stack
 
-`[Tool]` · `[Tool]` · `[Tool]` · `[Tool]`
+<div align="center">
 
-### Accounts
+`[Tool]` · `[Tool]` · `[Tool]` · `[Tool]` · `[Tool]`
 
-- Main: [@username](https://github.com/username)
-- Alt: [@username](https://github.com/username)
+</div>
+
+### Connected Accounts
+
+<div align="center">
+
+[@main-account](https://github.com/main-account) · [@alt-account](https://github.com/alt-account)
+
+</div>
 
 ---
 
