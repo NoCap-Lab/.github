@@ -4,7 +4,7 @@
 
 ### No cap. Just carry.
 
-[One-line tagline for visitors]
+Local-first tools, AI experiments, and practical automation.
 
 [![GitHub](https://img.shields.io/badge/GitHub-NoCap--Lab-black?style=flat-square&logo=github)](https://github.com/NoCap-Lab)
 
@@ -14,45 +14,35 @@
 
 ### What we build
 
-[2-3 sentences max. Public-facing, no internal stuff.]
+NoCap Lab is a personal workshop for useful software, local AI, and workflow automation. We keep experiments practical, documented, and easy to recover or run on another machine.
 
 ### Featured
 
 | Project | What it is |
 | :--- | :--- |
-| **[Project Name](LINK)** | [One-line description] |
-| **[Project Name](LINK)** | [One-line description] |
-| **[Project Name](LINK)** | [One-line description] |
+| **[wesai-local](https://github.com/NoCap-Lab/wesai-local)** | Private local AI lab and portable setup documentation. |
 
 ### Principles
 
-**01 — [Principle]**  
-[One line explanation]
+**01 — No cap.**<br>
+Be honest about what works, what fails, and what still needs testing.
 
-**02 — [Principle]**  
-[One line explanation]
+**02 — Carry the work.**<br>
+Prefer useful implementation over performative complexity.
 
-**03 — [Principle]**  
-[One line explanation]
+**03 — Keep it recoverable.**<br>
+Document setups so projects can move between machines without starting from zero.
 
 ### Stack
 
 <div align="center">
 
-`[Tool]` · `[Tool]` · `[Tool]` · `[Tool]` · `[Tool]`
-
-</div>
-
-### Connected Accounts
-
-<div align="center">
-
-[@main-account](https://github.com/main-account) · [@alt-account](https://github.com/alt-account)
+`GitHub` · `VS Code` · `PowerShell` · `llama.cpp`
 
 </div>
 
 ---
 
 <div align="center">
-<sub>[Footer line]</sub>
+<sub>Built for useful experiments. No cap, just carry.</sub>
 </div>

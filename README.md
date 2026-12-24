@@ -2,41 +2,36 @@
 
 > No cap. Just carry.
 
-[Short description of this repo / lab index]
+Organization profile and index for local-first AI, practical tools, and automation experiments.
 
 ## Structure
-```
-.
-├── [folder]/     # [what lives here]
-├── [folder]/     # [what lives here]
-└── README.md
-````
 
-## Main Repos
+```text
+.
+├── profile/      # public organization profile
+├── public/       # public profile assets
+└── README.md     # organization index
+```
+
+## Projects
 
 | Repo | Purpose | Owner Account |
 | :--- | :--- | :--- |
-| [repo-name](LINK) | [purpose] | [@username](LINK) |
-| [repo-name](LINK) | [purpose] | [@username](LINK) |
-| [repo-name](LINK) | [purpose] | [@username](LINK) |
+| [wesai-local](https://github.com/NoCap-Lab/wesai-local) | Private local AI lab, runtime configuration, experiments, and portable setup documentation. | NoCap Lab |
 
 ## Rules
 
-- [Rule 1: e.g. Stage before hardcoding]
-- [Rule 2: e.g. No push without review]
-- [Rule 3]
+- Keep experiments private while they are still being explored.
+- Document setup, recovery, and known limitations.
+- Review changes before publishing a project publicly.
+- Keep large binaries and model weights out of normal Git history.
 
 ## Setup
 
-```bash
-# clone
-git clone [LINK]
-
-# install / run
-[command]
-````
+```powershell
+git clone https://github.com/NoCap-Lab/wesai-local.git
+```
 
 ## Notes
 
-[Internal notes, links, TODOs]
-
+NoCap Lab is intentionally small and practical. Projects are built to be useful, portable, and honest about their limits.
