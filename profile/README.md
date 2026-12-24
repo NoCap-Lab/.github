@@ -4,6 +4,8 @@
 
 ### No cap. Just carry.
 
+<img src="../public/2.png" alt="NoCap Lab logo" width="160">
+
 Local-first tools, AI experiments, and practical automation.
 
 [![GitHub](https://img.shields.io/badge/GitHub-NoCap--Lab-black?style=flat-square&logo=github)](https://github.com/NoCap-Lab)

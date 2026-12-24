@@ -2,6 +2,8 @@
 
 > No cap. Just carry.
 
+<img src="./public/2.png" alt="NoCap Lab logo" width="160">
+
 Organization profile and index for local-first AI, practical tools, and automation experiments.
 
 ## Structure
