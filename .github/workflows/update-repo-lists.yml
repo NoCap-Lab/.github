@@ -1,0 +1,106 @@
+name: Update organization repo lists
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */6 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  update-readmes:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate repository lists
+        uses: actions/github-script@v7
+        env:
+          ORG_REPO_TOKEN: ${{ secrets.ORG_REPO_TOKEN }}
+        with:
+          github-token: ${{ secrets.ORG_REPO_TOKEN || github.token }}
+          script: |
+            const fs = require('fs');
+            const org = 'NoCap-Lab';
+            const tokenIsConfigured = Boolean(process.env.ORG_REPO_TOKEN);
+            if (!tokenIsConfigured) {
+              core.setFailed(
+                'Set the ORG_REPO_TOKEN repository secret to a token that can read all organization repositories.'
+              );
+              return;
+            }
+            const repos = await github.paginate(github.rest.repos.listForOrg, {
+              org,
+              type: 'all',
+              per_page: 100,
+              sort: 'full_name',
+              direction: 'asc'
+            });
+
+            const visibleRepos = repos;
+
+            const escapeCell = (value) => String(value ?? '')
+              .replace(/\\/g, '\\\\')
+              .replace(/\|/g, '\\|')
+              .replace(/\r?\n/g, ' ');
+
+            const rows = visibleRepos.map((repo) => {
+              const description = escapeCell(
+                repo.description || 'No description provided.'
+              );
+              const name = escapeCell(repo.name);
+              const url = repo.html_url;
+              const visibility = repo.visibility === 'private' ? 'Private' : 'Public';
+              return { name, url, description, visibility };
+            });
+
+            const rootRows = rows.map((repo) =>
+              `| [${repo.name}](${repo.url}) | ${repo.description} | ${repo.visibility} |`
+            ).join('\n');
+            const profileRows = rows.map((repo) =>
+              `| **[${repo.name}](${repo.url})** | ${repo.description} | ${repo.visibility} |`
+            ).join('\n');
+
+            const replaceSection = (content, start, end, replacement) => {
+              const pattern = new RegExp(
+                `(${start}[\\s\\S]*?${end})`,
+                'm'
+              );
+              if (!pattern.test(content)) {
+                throw new Error(`Missing generated section markers: ${start}`);
+              }
+              return content.replace(pattern, `${start}\n${replacement}\n${end}`);
+            };
+
+            const root = fs.readFileSync('README.md', 'utf8');
+            const profile = fs.readFileSync('profile/README.md', 'utf8');
+            const updatedRoot = replaceSection(
+              root,
+              '<!-- repo-list:start -->',
+              '<!-- repo-list:end -->',
+              `\n| Repo | Purpose | Visibility |\n| :--- | :--- | :--- |\n${rootRows}\n`
+            );
+            const updatedProfile = replaceSection(
+              profile,
+              '<!-- repo-list:start -->',
+              '<!-- repo-list:end -->',
+              `\n| Project | What it is | Visibility |\n| :--- | :--- | :--- |\n${profileRows}\n`
+            );
+
+            fs.writeFileSync('README.md', updatedRoot);
+            fs.writeFileSync('profile/README.md', updatedProfile);
+
+      - name: Commit and push changes
+        shell: bash
+        run: |
+          if git diff --quiet -- README.md profile/README.md; then
+            echo "Repository lists are already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md profile/README.md
+          git commit -m "chore: update organization repository lists"
+          git push

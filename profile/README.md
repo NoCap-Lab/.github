@@ -4,7 +4,7 @@
 
 ### No cap. Just carry.
 
-<img src="../public/2.png" alt="NoCap Lab logo" width="160">
+<img src="../public/Repo Card.png" alt="NoCap Lab repo card with the No Cap Lab wordmark and the tagline No cap, just carry." width="720">
 
 Local-first tools, AI experiments, and practical automation.
 
@@ -20,9 +20,16 @@ NoCap Lab is a personal workshop for useful software, local AI, and workflow aut
 
 ### Featured
 
-| Project | What it is |
-| :--- | :--- |
-| **[wesai-local](https://github.com/NoCap-Lab/wesai-local)** | Private local AI lab and portable setup documentation. |
+<!-- repo-list:start -->
+
+| Project | What it is | Visibility |
+| :--- | :--- | :--- |
+| **[.github](https://github.com/NoCap-Lab/.github)** | Organization profile, shared community health files, and automation. | Public |
+| **[devkit](https://github.com/NoCap-Lab/devkit)** | A lightweight, portable command-line toolkit for everyday development workflows. | Public |
+| **[mystreamtv](https://github.com/NoCap-Lab/mystreamtv)** | TypeScript-based streaming project. | Public |
+| **[wesai-local](https://github.com/NoCap-Lab/wesai-local)** | WesAI local AI lab, runtime configuration, experiments, and portable setup documentation. | Private |
+
+<!-- repo-list:end -->
 
 ### Principles
 
