@@ -1,12 +1,44 @@
-## Hi there 👋
+<div align="center">
 
-<!--
+# ♠ NoCap-Lab
 
-**Here are some ideas to get you started:**
+**No cap. Just carry.**
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+[One line what this lab is for]
+
+</div>
+
+---
+
+### About
+
+[2-3 sentences. What gets built here, who it's for, why it exists.]
+
+### Main Repos
+
+| Project | Description | Status |
+| :--- | :--- | :--- |
+| [Repo Name](REPO_LINK) | [What it does] | `Active` |
+| [Repo Name](REPO_LINK) | [What it does] | `WIP` |
+| [Repo Name](REPO_LINK) | [What it does] | `Archived` |
+
+### Principles
+
+- [Principle 1]
+- [Principle 2]
+- [Principle 3]
+
+### Stack
+
+`[Tool]` · `[Tool]` · `[Tool]` · `[Tool]`
+
+### Accounts
+
+- Main: [@username](https://github.com/username)
+- Alt: [@username](https://github.com/username)
+
+---
+
+<div align="center">
+<sub>[Footer line]</sub>
+</div>
